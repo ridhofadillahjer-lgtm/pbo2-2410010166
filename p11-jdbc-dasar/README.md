@@ -47,4 +47,4 @@ Tanda tanya (`?`) di query `LIKE ?` tidak punya nilai, jadi `executeQuery()` mel
 
 ## Deklarasi Penggunaan AI
 
-`SESUAIKAN BILA PERLU` Saya memakai Claude (Anthropic) untuk membantu menyiapkan kode proyek (termasuk `CrudAnggotaKonsol`) berdasarkan modul, serta menyusun jawaban eksperimen di README ini. Kata sandi dan kredensial database tidak saya bagikan ke layanan AI. Seluruh kode saya jalankan dan uji sendiri di NetBeans dengan MySQL Laragon.
+Saya memakai Claude (Anthropic) untuk membantu menyiapkan kode proyek (termasuk `CrudAnggotaKonsol`) berdasarkan modul, serta menyusun jawaban eksperimen di README ini. Kata sandi dan kredensial database tidak saya bagikan ke layanan AI. Seluruh kode saya jalankan dan uji sendiri di NetBeans dengan MySQL Laragon.
