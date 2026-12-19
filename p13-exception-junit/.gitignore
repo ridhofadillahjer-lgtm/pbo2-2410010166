@@ -1,0 +1,5 @@
+# Hasil build Maven
+target/
+# Pengaturan pribadi NetBeans
+nbproject/private/
+nbactions.xml
