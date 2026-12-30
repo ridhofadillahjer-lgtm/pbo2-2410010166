@@ -68,11 +68,11 @@ PDF memuat judul `SiPerpus, Daftar Peminjaman 01/09/2026 sampai 30/09/2026` dan 
 
 Modul menyebut 39 test. Selisih 4 sama dengan jumlah test di `PerpanjanganTest`.
 
-![Test Results](screenshot/test-results.png)
+![Test Results](img/test-results.png)
 
 ## Tangkapan Layar Aplikasi
-![Peminjaman](screenshot/peminjaman.png)
-![Laporan](screenshot/laporan.png)
+![Peminjaman](img/peminjaman.png)
+![Laporan](img/laporan.png)
 
 ## Deklarasi Penggunaan AI
 Saya menggunakan **Claude (Anthropic)** untuk:
